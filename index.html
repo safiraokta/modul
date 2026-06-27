@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Modul Ajar AI Pro | Solusi Bebas Stres Administrasi Guru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+
+        .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(to right, #FCD34D, #F59E0B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-gradient-blue {
+            background: linear-gradient(to right, #3B82F6, #1D4ED8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-gradient-green {
+            background: linear-gradient(to right, #10B981, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-gradient-purple {
+            background: linear-gradient(to right, #8B5CF6, #6D28D9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#374151 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .shadow-gold {
+            box-shadow: 0 0 40px rgba(245, 158, 11, 0.3);
+        }
+
+        .shadow-blue {
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.3);
+        }
+
+        .shadow-green {
+            box-shadow: 0 0 40px rgba(16, 185, 129, 0.3);
+        }
+
+        .shadow-purple {
+            box-shadow: 0 0 40px rgba(139, 92, 246, 0.3);
+        }
+
+        .blink-red {
+            animation: blinker 1s linear infinite;
+            color: #EF4444;
+            font-weight: bold;
+        }
+
+        @keyframes blinker {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes blob {
+            0% {
+                transform: translate(0px, 0px) scale(1);
+            }
+
+            33% {
+                transform: translate(30px, -50px) scale(1.1);
+            }
+
+            66% {
+                transform: translate(-20px, 20px) scale(0.9);
+            }
+
+            100% {
+                transform: translate(0px, 0px) scale(1);
+            }
+        }
+
+        @keyframes bounce-x {
+
+            0%,
+            100% {
+                transform: translateX(-25%);
+                animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+            }
+
+            50% {
+                transform: translateX(0);
+                animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+            }
+        }
+
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+
+        .product-card {
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .faq-item {
+            transition: all 0.2s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #F59E0B;
+        }
+
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- URGENCY BAR -->
+    <div
+        class="bg-red-600 text-white text-xs sm:text-sm font-bold text-center py-3 px-4 flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4 sticky top-0 z-50 shadow-md">
+        <span class="flex items-center gap-2">⚠️ <span class="blink-red text-white">PERINGATAN:</span> PROMO LAUNCHING
+            80% DITUTUP HARI INI JAM 23:59 WIB.</span>
+        <a href="http://lynk.id/ekaducation/x97do5m4zd05/checkout" target="_blank"
+            class="bg-white text-red-600 px-4 py-1.5 rounded-full text-xs font-semibold hover:bg-gray-100 transition shadow-sm">Klaim
+            Promo Sekarang →</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-12 pb-20 lg:pt-24 lg:pb-32 bg-purple-900 text-white overflow-hidden bg-pattern">
+        <div
+            class="absolute top-0 left-1/2 w-96 h-96 bg-gray-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-50 animate-blob">
+        </div>
+        <div
+            class="absolute top-0 right-1/4 w-96 h-96 bg-purple-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-50 animate-blob animation-delay-2000">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/20 text-blue-300 text-xs font-bold uppercase tracking-wider mb-6 border border-blue-500/30">
+                <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                Software AI Khusus Kurikulum Merdeka 2026
+            </div>
+
+            <h1
+                class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-heading font-extrabold tracking-tight mb-6 leading-tight max-w-5xl mx-auto">
+                Tinggalkan Cara Lama! Cetak RPP, LKPD & Asesmen <br class="hidden lg:block">
+                <span class="text-gradient-gold border-b-4 border-yellow-500">Hanya Dalam 120 Detik.</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Tonton video pendek di bawah ini untuk melihat bagaimana Modul Ajar AI Pro menyelamatkan ribuan jam
+                waktu guru Indonesia dari siksaan administrasi yang berulang.
+            </p>
+
+            <div class="max-w-4xl mx-auto mb-12 relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-yellow-500 to-yellow-300 rounded-2xl blur opacity-30 group-hover:opacity-50 transition duration-1000">
+                </div>
+                <div
+                    class="relative bg-gray-800 rounded-xl overflow-hidden aspect-video border-2 border-gray-700 shadow-2xl">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/QwM2qY3dxAc"
+                        title="Video Tutorial Modul Ajar AI Pro" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="text-sm text-gray-400 mt-4 italic">▶ Klik pada video untuk melihat demonstrasi langsung
+                    (Durasi: 3 Menit)</p>
+            </div>
+            <!-- CTA Utama - Tombol Biru -->
+            <div class="flex flex-col items-center">
+                <a href="http://lynk.id/ekaducation/x97do5m4zd05/checkout"
+                    class="inline-flex items-center justify-center px-8 py-4 sm:px-10 sm:py-5 text-lg sm:text-xl font-black text-white bg-gray-600 rounded-xl shadow-blue hover:bg-gray-700 btn-primary transition-all duration-300">
+                    SAYA MAU AKSES APLIKASINYA SEKARANG →
+                </a>
+                <div class="flex flex-wrap items-center justify-center gap-4 mt-6 text-sm text-gray-400 font-medium">
+                    <span class="flex items-center gap-1">✅ Bayar Sekali Seumur Hidup</span>
+                    <span class="flex items-center gap-1">✅ Tanpa Langganan Bulanan</span>
+                    <span class="flex items-center gap-1">✅ Update Gratis Selamanya</span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- LOGO BANNER -->
+        <section class="py-8 border-b border-gray-200 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <p class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest mb-6">MENDUKUNG
+                    PENYUSUNAN
+                    MODUL UNTUK JENJANG:</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <img src="https://placehold.co/100x100/3B82F6/white?text=SD"
+                                class="w-10 h-10 rounded-full object-cover" alt="SD">
+                        </div>
+                        <span class="text-xs text-gray-500">SD/MI</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <img src="https://placehold.co/100x100/10B981/white?text=SMP"
+                                class="w-10 h-10 rounded-full object-cover" alt="SMP">
+                        </div>
+                        <span class="text-xs text-gray-500">SMP/MTs</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <img src="https://placehold.co/100x100/8B5CF6/white?text=SMA"
+                                class="w-10 h-10 rounded-full object-cover" alt="SMA">
+                        </div>
+                        <span class="text-xs text-gray-500">SMA/MA</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <img src="https://placehold.co/100x100/F59E0B/white?text=SMK"
+                                class="w-10 h-10 rounded-full object-cover" alt="SMK">
+                        </div>
+                        <span class="text-xs text-gray-500">SMK/MAK</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAIN POINTS SECTION -->
+        <section class="py-16 md:py-24 bg-red-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+                <h2 class="text-3xl md:text-5xl font-heading font-black text-gray-900 mb-8 leading-tight">
+                    Jujur Saja, Apakah Ini yang <br> <span class="text-red-600 underline decoration-wavy">Sering Anda
+                        Alami</span> Setiap Semester?
+                </h2>
+
+                <div class="grid gap-6 text-left mb-12">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-red-500 flex gap-4 items-start">
+                        <span class="text-3xl">😫</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-900 mb-1">Akhir Pekan Terampas untuk Mengetik RPP
+                            </h3>
+                            <p class="text-gray-600">Alih-alih berkumpul bersama keluarga, Anda malah sibuk di depan
+                                laptop
+                                pusing menyusun sintaks PjBL, CP, dan TP yang memakan waktu berhari-hari.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-red-500 flex gap-4 items-start">
+                        <span class="text-3xl">😡</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-900 mb-1">Mencoba Pakai ChatGPT, Tapi Hasilnya Hancur
+                            </h3>
+                            <p class="text-gray-600">Saat Anda suruh AI biasa membuat kuis, yang keluar malah format
+                                form
+                                website. Saat dicetak, layoutnya berantakan dan rubrik penilaian sikap selalu dilupakan.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-red-500 flex gap-4 items-start">
+                        <span class="text-3xl">💸</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-900 mb-1">Terpaksa Beli RPP Joki Ratusan Ribu</h3>
+                            <p class="text-gray-600">Karena mepet waktu akreditasi, Anda beli RPP dari oknum. Ternyata
+                                formatnya copy-paste asal-asalan, nama sekolah orang lain masih nyangkut, dan tidak bisa
+                                disesuaikan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="inline-block bg-red-100 text-red-800 font-bold px-6 py-3 rounded-full text-lg border border-red-200">
+                    🛑 Stop Penderitaan Ini. Anda adalah seorang PENDIDIK, bukan PENGETIK!
+                </div>
+            </div>
+        </section>
+
+        <!-- SOLUTION SECTION -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-12 md:mb-16">
+                    <span class="text-purple-500 font-bold tracking-wider uppercase text-sm mb-2 block">Jalan Keluar
+                        Terbaik</span>
+                    <h2 class="text-3xl md:text-5xl font-heading font-black text-gray-900 mb-6">
+                        Memperkenalkan <span class="text-gradient-soft-purple">Modul Ajar AI Pro</span>
+                    </h2>
+                    <p class="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">
+                        Sistem pertama di Indonesia yang menggunakan arsitektur <strong class="text-gray-900">Chained-AI
+                            Generation</strong>. Sistem ini memaksa AI bekerja 4 tahap secara terisolasi untuk
+                        menghasilkan
+                        dokumen setebal buku paket yang formatnya siap masuk ke MS Word.
+                    </p>
+                </div>
+                <!-- INSTRUKSI: Gambar 3D Box Produk Anda Letakkan di Sini -->
+                <div class="relative max-w-4xl mx-auto mb-24">
+                    <div class="absolute inset-0 bg-blue-500/20 blur-[100px] rounded-full"></div>
+
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4G2BNigm2q9DLn_MxBz3A8X9b8wyqaaRa_tykw-T2oNeTyZPNc2sHTohELglsoV5cgtMPrqTj6lD3IRFq_gEFakt6I5p-fkAZKFdrVN9CdZioDPPAPnedCabYKLxAZBjbzEVDoEokNuVwxqvziQdIZhGkGPdHMmPNfI2SoNwoTfPX8wNzoFqnihh1_mV-/s500/modul-ajar-terbaru.png"
+                        alt="Modul Ajar AI Pro Box"
+                        class="relative z-10 w-full rounded-2xl drop-shadow-2xl mx-auto transform hover:scale-105 transition duration-500" />
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-heading font-bold mb-6 text-gray-900">Bukan Sekadar Prompt
+                            Biasa. Ini adalah Mesin Pabrik Modul.</h3>
+                        <ul class="space-y-6">
+                            <li class="flex gap-4">
+                                <div
+                                    class="flex-shrink-0 w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-2xl">
+                                    🧠</div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-lg mb-1">Paham 100% Regulasi Kurikulum
+                                        Merdeka
+                                    </h4>
+                                    <p class="text-gray-600 text-sm">Otomatis memasukkan elemen 3M (Mindful, Meaningful,
+                                        Joyful), Profil Lulusan, dan Sintaks Model (PjBL, TaRL, dll) ke dalam skenario
+                                        ajar
+                                        Anda.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <div
+                                    class="flex-shrink-0 w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-2xl">
+                                    ⚙️</div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-lg mb-1">Dukungan Mutlak Ratusan Jurusan SMK
+                                    </h4>
+                                    <p class="text-gray-600 text-sm">Satu-satunya sistem yang menyediakan database
+                                        dropdown
+                                        lengkap dari Teknik Alat Berat, Tata Boga, RPL, hingga Nautika Kapal.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <div
+                                    class="flex-shrink-0 w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-2xl">
+                                    🖨️</div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-lg mb-1">Format Fisik "Siap Cetak Kertas"
+                                    </h4>
+                                    <p class="text-gray-600 text-sm">AI kami dilatih khusus untuk membuat kolom isian
+                                        titik-titit (.........) dan tabel observasi kosong, bukan form input HTML yang
+                                        merusak kertas cetak.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-100 p-4 rounded-2xl border border-gray-200">
+                        <div class="bg-white rounded-xl overflow-hidden shadow-lg">
+                            <div class="bg-gray-800 px-4 py-3 flex gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                <span class="text-gray-400 text-xs ml-2">Dashboard Aplikasi</span>
+                            </div>
+                            <div class="p-6 bg-gradient-to-br from-purple-50 to-white">
+                                <img src="https://cdn.phototourl.com/free/2026-06-11-ccd1ad4a-2d8f-4bea-8ec0-7b4a7994ef2d.png"
+                                    alt="Dashboard Modul Ajar AI Pro" class="w-full rounded-lg shadow-md">
+                                <div class="text-center mt-4">
+                                    <h4 class="font-bold text-gray-900">Modul Ajar AI Pro</h4>
+                                    <p class="text-sm text-gray-500 mt-2">Siap Digunakan Kapan Saja</p>
+                                    <div class="mt-4 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="w-3/4 h-full bg-purple-500 rounded-full"></div>
+                                    </div>
+                                    <p class="text-xs text-gray-400 mt-2">Aktif & Siap Membantu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tombol Ungu di Solution Section -->
+                <div class="text-center mt-12">
+                    <a href="http://lynk.id/ekaducation/x97do5m4zd05/checkout"
+                        class="inline-flex items-center justify-center px-8 py-4 text-lg font-black text-white bg-gradient-to-r from-purple-500 to-indigo-600 rounded-xl shadow-soft-purple hover:from-purple-600 hover:to-indigo-700 btn-primary transition-all duration-300">
+                        ✅ AMBIL AKSES SEKARANG
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Product 1 -->
+            <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700 product-card">
+                <div class="h-80 bg-white rounded-lg flex items-center justify-center p-4 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdWe7-CkMxOGwXhLQkKMLURVx7bg-UDcd-LQ&s"
+                        alt="Modul Inti Terintegrasi" class="max-w-full max-h-full object-contain rounded-lg">
+                </div>
+
+                <h3 class="font-bold text-xl text-yellow-500 mt-4 mb-2">
+                    1. Modul Inti Terintegrasi
+                </h3>
+
+                <p class="text-gray-400 text-sm">
+                    Identitas lengkap, terbagi per pertemuan, skenario 3M, dan sinkronisasi sintaks model otomatis.
+                </p>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700 product-card">
+                <div class="h-80 bg-white rounded-lg flex items-center justify-center p-4 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYCorysJurOE68SVx4gssbx1NO2kS0FQijnQ&s"
+                        alt="Lembar Asesmen Siswa" class="max-w-full max-h-full object-contain rounded-lg">
+                </div>
+
+                <h3 class="font-bold text-xl text-yellow-500 mt-4 mb-2">
+                    2. Lembar Asesmen Siswa
+                </h3>
+
+                <p class="text-gray-400 text-sm">
+                    Lembar ujian bersih siap cetak dengan 5 tipe soal standar tanpa kunci jawaban.
+                </p>
+            </div>
+
+
+
+            <!-- Product 3 -->
+            <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700 product-card">
+                <div class="h-80 bg-white rounded-lg flex items-center justify-center p-4 overflow-hidden">
+                    <img src="https://spkn.co.id/_next/image?url=https%3A%2F%2Fmyhcceidqlxapfuqtyst.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fbuku%2Fbook-covers%2F1777367737092-9d6un4k15k.jpg&w=3840&q=75"
+                        alt="LKPD & Materi" class="max-w-full max-h-full object-contain rounded-lg">
+                </div>
+
+                <h3 class="font-bold text-xl text-yellow-500 mt-4 mb-2">
+                    3. Lampiran LKPD & Materi
+                </h3>
+
+                <p class="text-gray-400 text-sm">
+                    LKM per pertemuan (alat, bahan, langkah), dan bahan bacaan layaknya buku teks.
+                </p>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700 product-card">
+                <div class="h-80 bg-white rounded-lg flex items-center justify-center p-4 overflow-hidden">
+                    <img src="https://imgv2-2-f.scribdassets.com/img/document/921163082/original/a1906c0106/1?v=1"
+                        alt="LKPD & Materi" class="max-w-full max-h-full object-contain rounded-lg">
+                </div>
+
+                <h3 class="font-bold text-xl text-yellow-500 mt-4 mb-2">
+                    4. Lampiran LKPD & Materi
+                </h3>
+
+                <p class="text-gray-400 text-sm">
+                    LKM per pertemuan (alat, bahan, langkah), dan bahan bacaan layaknya buku teks.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Tombol Ungu di Output Section -->
+        <div class="text-center mt-12">
+            <a href="http://lynk.id/ekaducation/x97do5m4zd05/checkout"
+                class="inline-flex items-center justify-center px-8 py-4 text-lg font-black text-white bg-purple-600 rounded-xl shadow-purple hover:bg-purple-700 btn-primary transition-all duration-300">
+                🚀 AMBIL AKSES SEKARANG
+            </a>
+        </div>
+        </div>
+
+
+        <!-- COMPARISON TABLE -->
+        <section class="py-24 bg-gray-50">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl md:text-4xl font-heading font-black text-center mb-12 text-gray-900">Kenapa Tidak
+                    Pakai
+                    AI Gratisan Saja?</h2>
+
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-200">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="p-6 text-gray-500 font-bold w-1/3 border-b">Fitur & Hasil Output</th>
+                                <th class="p-6 text-center text-gray-500 font-bold w-1/3 border-b border-x bg-gray-50">
+                                    AI
+                                    Biasa (ChatGPT, dll)</th>
+                                <th
+                                    class="p-6 text-center font-black w-1/3 border-b bg-blue-50 text-brand-primary text-xl">
+                                    Modul Ajar AI Pro</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-6 border-b font-medium">Bahan Bacaan & Materi</td>
+                                <td class="p-6 border-b border-x text-center text-gray-500 bg-gray-50">Diringkas,
+                                    terlalu
+                                    pendek.</td>
+                                <td class="p-6 border-b text-center font-bold text-green-600 bg-blue-50/30">Super
+                                    Panjang &
+                                    Ekstensif Laksana Buku.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b font-medium">Format Output Kertas</td>
+                                <td class="p-6 border-b border-x text-center text-gray-500 bg-gray-50">Sering keluar
+                                    kotak
+                                    form HTML (Tidak bisa diprint).</td>
+                                <td class="p-6 border-b text-center font-bold text-green-600 bg-blue-50/30">Titik-titik
+                                    &
+                                    tabel kosong murni untuk tulis tangan.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b font-medium">Pemisahan Dokumen Rahasia</td>
+                                <td class="p-6 border-b border-x text-center text-gray-500 bg-gray-50">Soal & Kunci
+                                    digabung
+                                    dalam satu kertas.</td>
+                                <td class="p-6 border-b text-center font-bold text-green-600 bg-blue-50/30">Lembar Siswa
+                                    Bersih + Lembar Guru (Kunci & Rubrik) Terpisah.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b font-medium">Kesesuaian Jurusan Kejuruan (SMK)</td>
+                                <td class="p-6 border-b border-x text-center text-gray-500 bg-gray-50">General, tidak
+                                    paham
+                                    materi produktif SMK.</td>
+                                <td class="p-6 border-b text-center font-bold text-green-600 bg-blue-50/30">Database
+                                    dropdown khusus SMK terlengkap.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b font-medium">Ekspor Microsoft Word</td>
+                                <td class="p-6 border-b border-x text-center text-gray-500 bg-gray-50">Copy-paste
+                                    manual,
+                                    margin berantakan.</td>
+                                <td class="p-6 border-b text-center font-bold text-green-600 bg-blue-50/30">1-Klik Unduh
+                                    Otomatis, Format Justify rapi.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS (Social Proof) -->
+        <section class="py-24 bg-white border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl md:text-4xl font-heading font-black text-center mb-16 text-gray-900">Telah Menghemat
+                    Ribuan Jam Waktu Guru</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimoni 1 (Screenshot WA Placeholder) -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+                        <img src="https://cdn.phototourl.com/free/2026-06-27-e0416534-cae1-4dbf-a584-8aa0fd786fe0.png"
+                            alt="Testimoni WA" class="w-full rounded-xl mb-4 shadow-sm" />
+                        <p class="text-gray-700 italic">"Gila sih ini... biasanya mikir sintaks PBL butuh seharian, pake
+                            ini
+                            2 menit kelar dan langsung masuk Word. Makasih pembuatnya!"</p>
+                        <p class="font-bold mt-4 text-sm">- Bp. Ahmad, Guru SMA</p>
+                    </div>
+                    <!-- Testimoni 2 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+                        <img src="https://cdn.phototourl.com/free/2026-06-27-94aff16f-8f1d-4638-b040-7669d4a3be00.png"
+                            alt="Testimoni WA" class="w-full rounded-xl mb-4 shadow-sm" />
+                        <p class="text-gray-700 italic">"Saya guru SMK Kuliner, AI lain selalu ngaco kalau disuruh buat
+                            LKPD
+                            Praktik Resep. Di aplikasi ini malah dibikinin daftar alat bahan spesifik banget!"</p>
+                        <p class="font-bold mt-4 text-sm">- Ibu Rina, Guru Kejuruan</p>
+                    </div>
+                    <!-- Testimoni 3 (Video Placeholder) -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200">
+                        <img src="https://cdn.phototourl.com/free/2026-06-27-b76fe96e-dfd3-4c80-90e6-d6531073dc3b.png"
+                            alt="Testimoni WA" class="w-full rounded-xl mb-4 shadow-sm" />
+                        <p class="text-gray-700 italic">"Sebagai pimpinan sekolah, saya sangat terbantu. Aplikasi ini
+                            memudahkan guru-guru kami menyusun perangkat ajar dan LKPD berbasis Kurikulum Merdeka secara
+                            instan, akurat, dan sesuai standar supervisi."</p>
+                        <p class="font-bold mt-4 text-sm">- Bp. Surya, Kepala Sekolah</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRICING SECTION -->
+
+        <section id="pricing"
+            class="py-16 md:py-24 bg-gradient-to-br from-gray-900 via-purple-900 to-indigo-900 text-white relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
+                <h2 class="text-3xl md:text-5xl font-heading font-black text-center mb-4">Berapa Harga Waktu Luang Anda?
+                </h2>
+                <p class="text-center text-gray-300 text-base md:text-lg mb-8 md:mb-12 max-w-2xl mx-auto">Membayar jasa
+                    joki
+                    RPP bisa memakan biaya <strong class="text-white">Rp 300.000 hingga Rp 500.000 per
+                        semester</strong>.
+                    Mari kita berhitung nilai aset aplikasi ini:</p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
+                    <div
+                        class="lg:col-span-2 bg-gray-800/50 p-6 md:p-8 rounded-3xl border border-gray-700 backdrop-blur-sm">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-purple-300 border-b border-gray-700 pb-4">
+                            Yang
+                            Anda Dapatkan Hari Ini:</h3>
+                        <ul class="space-y-4 mb-8">
+                            <li
+                                class="flex flex-col sm:flex-row justify-between items-start sm:items-center text-base md:text-lg gap-2">
+                                <span class="flex items-center gap-3">✅ Akses Modul Ajar AI Pro Seumur Hidup</span>
+                                <span class="text-gray-400 line-through text-sm">Rp 499.000</span>
+                            </li>
+                            <li
+                                class="flex flex-col sm:flex-row justify-between items-start sm:items-center text-base md:text-lg gap-2">
+                                <span class="flex items-center gap-3">✅ Fitur Ekspor Microsoft Word Otomatis</span>
+                                <span class="text-gray-400 line-through text-sm">Rp 150.000</span>
+                            </li>
+                            <li
+                                class="flex flex-col sm:flex-row justify-between items-start sm:items-center text-base md:text-lg gap-2">
+                                <span class="flex items-center gap-3">✅ Database Dropdown Kejuruan SMK Lengkap</span>
+                                <span class="text-gray-400 line-through text-sm">Rp 200.000</span>
+                            </li>
+                            <li
+                                class="flex flex-col sm:flex-row justify-between items-start sm:items-center text-base md:text-lg gap-2">
+                                <span class="flex items-center gap-3">✅ Update Sistem Regulasi Kurikulum Gratis</span>
+                                <span class="text-purple-300 font-bold">Priceless</span>
+                            </li>
+                        </ul>
+                        <div
+                            class="bg-gray-900 p-4 rounded-xl flex flex-col sm:flex-row justify-between items-center gap-3 border border-gray-700">
+                            <span class="text-base md:text-xl font-bold">Total Nilai Sebenarnya:</span>
+                            <span class="text-xl md:text-2xl font-black text-red-500 line-through">Rp 849.000</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-b from-purple-400 to-indigo-500 p-1 rounded-3xl shadow-soft-purple">
+                        <div
+                            class="bg-white text-gray-900 h-full rounded-[23px] p-6 md:p-8 text-center relative overflow-hidden">
+                            <div
+                                class="absolute top-0 right-0 bg-red-600 text-white font-bold px-6 py-1 transform rotate-45 translate-x-6 translate-y-3 text-xs shadow-md">
+                                DISKON 80%</div>
+
+                            <p class="text-gray-500 font-bold uppercase tracking-wider text-xs mb-2">Penawaran Gila Hari
+                                Ini
+                            </p>
+                            <div class="text-5xl md:text-6xl font-heading font-black text-gray-900 mb-2">Rp 99rb</div>
+                            <p class="text-xs text-gray-500 mb-6 font-medium border-b pb-6">Sekali Bayar. Akses Seumur
+                                Hidup.<br>Tanpa Biaya Bulanan/Tahunan.</p>
+
+                            <a href="http://lynk.id/ekaducation/x97do5m4zd05/checkout"
+                                class="w-full bg-gradient-to-r from-purple-500 to-indigo-600 text-white text-base md:text-xl font-black py-4 rounded-xl shadow-soft-purple hover:from-purple-600 hover:to-indigo-700 btn-primary transition-all mb-4 block text-center">
+                                AMBIL AKSESNYA →
+                            </a>
+
+                            <p class="text-xs text-red-500 font-bold blink-red">⚠️ Sisa Kuota Promo: 14 Orang Saja</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 text-center sm:text-left bg-gray-800/30 p-6 rounded-2xl border border-gray-700 max-w-3xl mx-auto">
+                    <div
+                        class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white text-2xl shrink-0">
+                        ✓</div>
+                    <div>
+                        <h4 class="text-lg md:text-xl font-bold text-white mb-2">Garansi 100% Uang Kembali (7 Hari)</h4>
+                        <p class="text-gray-300 text-sm">Jika aplikasi ini tidak membantu Anda menyusun perangkat ajar
+                            menjadi lebih cepat dan rapi, hubungi kami dalam 7 hari dan uang Anda kami kembalikan utuh.
+                            Tanpa pertanyaan berbelit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6">
+                <h2 class="text-3xl md:text-4xl font-heading font-black text-center mb-12 text-gray-900">Pertanyaan
+                    Paling
+                    Sering Diajukan</h2>
+                <div class="space-y-4 md:space-y-6">
+                    <div class="p-5 md:p-6 border border-gray-200 rounded-2xl faq-item">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">❓ Apakah ini langganan per bulan?
+                        </h3>
+                        <p class="text-gray-600 text-sm md:text-base">Tidak. Pembayaran Rp 99.000 ini adalah
+                            <strong>sekali
+                                seumur hidup</strong>. Anda akan mendapatkan akses ke aplikasi beserta update fitur
+                            terbarunya secara gratis di masa mendatang.</p>
+                    </div>
+                    <div class="p-5 md:p-6 border border-gray-200 rounded-2xl faq-item">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">❓ Kenapa harus menggunakan aplikasi
+                            ini?
+                        </h3>
+                        <p class="text-gray-600 text-sm md:text-base">Sistem ini dirancang khusus untuk kebutuhan guru
+                            Indonesia. Dengan arsitektur Chained-AI Generation, Anda mendapatkan dokumen yang
+                            <strong>siap
+                                cetak, rapi, dan sesuai kurikulum</strong> tanpa perlu repot mengedit ulang.</p>
+                    </div>
+                    <div class="p-5 md:p-6 border border-gray-200 rounded-2xl faq-item">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">❓ Apakah bisa digunakan untuk
+                            jenjang
+                            SMK?</h3>
+                        <p class="text-gray-600 text-sm md:text-base">Tentu saja! Aplikasi kami sangat superior karena
+                            memiliki pangkalan data dropdown yang berisi <strong>spektrum kejuruan SMK Kurikulum Merdeka
+                                terlengkap se-Indonesia</strong>.</p>
+                    </div>
+                    <div class="p-5 md:p-6 border border-gray-200 rounded-2xl faq-item">
+                        <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">❓ Bagaimana cara mendapatkannya?
+                        </h3>
+                        <p class="text-gray-600 text-sm md:text-base">Klik tombol <strong>"AMBIL AKSESNYA"</strong> di
+                            atas,
+                            lakukan pembayaran sekali saja, dan Anda akan mendapatkan akses seumur hidup ke aplikasi
+                            Modul
+                            Ajar AI Pro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-gray-950 text-gray-400 py-8 md:py-12 text-center border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4">
+                <h3
+                    class="font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-indigo-400 text-xl md:text-2xl mb-3 md:mb-4">
+                    Modul Ajar AI Pro</h3>
+                <p class="mb-4 md:mb-6 max-w-md mx-auto text-xs md:text-sm">Dedikasi teknologi untuk kemerdekaan
+                    mengajar
+                    guru Indonesia. Bebaskan waktu Anda, fokuslah pada siswa.</p>
+                <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs md:text-sm mb-6 md:mb-8">
+                    <a href="#" class="hover:text-purple-400 transition">Syarat & Ketentuan</a>
+                    <a href="#" class="hover:text-purple-400 transition">Kebijakan Privasi</a>
+                    <a href="#" class="hover:text-purple-400 transition">Hubungi Kami</a>
+                </div>
+                <p class="text-xs">&copy; 2026 Modul Ajar AI Pro. Hak Cipta Dilindungi Undang-Undang.</p>
+            </div>
+        </footer>
+</body>
+
+</html>
